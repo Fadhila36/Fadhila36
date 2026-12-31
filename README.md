@@ -12,8 +12,8 @@
 
 <!-- Quick Action Navigation: Unified Obsidian & Electric Lime Design System -->
 <p align="center">
-  <a href="https://www.fadhilaabiyyu.my.id" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-fadhilaabiyyu.my.id-0A0A0A?style=for-the-badge&logo=vercel&logoColor=CCFF00" alt="Portfolio">
+  <a href="https://fadhila.tech" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-fadhila.tech-0A0A0A?style=for-the-badge&logo=vercel&logoColor=CCFF00" alt="Portfolio">
   </a>
   <a href="https://linkedin.com/in/muhammad-fadhila" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=CCFF00" alt="LinkedIn">
